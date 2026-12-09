@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [18, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: node dist/index.js tools >/dev/null
+      - name: doctor fails closed without a key
+        run: |
+          if node dist/index.js doctor; then
+            echo "doctor should fail when no team key is configured"
+            exit 1
+          fi

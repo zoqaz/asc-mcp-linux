@@ -1,0 +1,40 @@
+{
+  "name": "asc-mcp-linux",
+  "version": "1.0.0",
+  "description": "Linux-compatible MCP server for the Apple App Store Connect API",
+  "type": "module",
+  "bin": {
+    "asc-mcp-linux": "./dist/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && mkdir -p dist/manifest && cp src/manifest/catalog.json dist/manifest/catalog.json",
+    "test": "vitest run",
+    "doctor": "node dist/index.js doctor",
+    "tools": "node dist/index.js tools",
+    "catalog": "python3 scripts/build-catalog.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zoqaz/asc-mcp-linux"
+  },
+  "license": "MIT",
+  "author": "Zohaib Qazi",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^2.1.9"
+  }
+}

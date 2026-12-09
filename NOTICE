@@ -1,0 +1,12 @@
+asc-mcp-linux
+Copyright (c) 2026 Zohaib Qazi
+
+This project is a TypeScript port of asc-mcp, the original Swift
+implementation for macOS:
+
+  https://github.com/zelentsov-dev/asc-mcp
+  Copyright (c) 2025 Aleksei Zelentsov
+
+asc-mcp is licensed under the MIT License. That copyright notice and
+the MIT permission notice are included in the LICENSE file of this
+repository.
