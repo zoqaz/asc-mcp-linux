@@ -1,5 +1,7 @@
 # asc-mcp-linux
 
+[![CI](https://github.com/zoqaz/asc-mcp-linux/actions/workflows/ci.yml/badge.svg)](https://github.com/zoqaz/asc-mcp-linux/actions/workflows/ci.yml) [![Node.js](https://img.shields.io/badge/node-%3E%3D18-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/) [![MCP](https://img.shields.io/badge/MCP-server-6e56cf)](https://modelcontextprotocol.io)
+
 Linux-compatible MCP server for the [App Store Connect API](https://developer.apple.com/documentation/appstoreconnectapi). It speaks stdio, signs a Team API key locally (ES256 JWT), and exposes App Store Optimisation and release tools: app name and subtitle, version description and keywords, screenshots, reviews, analytics, TestFlight, and review submission.
 
 [zelentsov-dev/asc-mcp](https://github.com/zelentsov-dev/asc-mcp) is the original Swift implementation. It runs on macOS only. This repository is a TypeScript port that runs on Linux and anywhere Node.js runs, so the same tools are available on a headless server. The private key stays in the process and is not written to logs or tool results.
