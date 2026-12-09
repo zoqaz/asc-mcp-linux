@@ -1,6 +1,6 @@
 {
   "name": "asc-mcp-linux",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Linux-compatible MCP server for the Apple App Store Connect API",
   "type": "module",
   "bin": {
